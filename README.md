@@ -57,6 +57,7 @@ This repository tracks top **SaaS platforms** 🏢 and **open-source projects** 
 | **[Attestiv](https://attestiv.com/)** 📑 | $199 / month (Business tier) | Free Starter tier for journalists & fact-checkers | **$15M+ Est. Valuation** (Seed/Series A) | Forensic media integrity platform for insurance, document authentication, and news media. Detects deepfakes in re-captured screenshot formats. |
 | **[Resemble Detect](https://www.resemble.ai/)** 🎙️ | $99 / month (Pro tier) | 50 free detection minutes upon registration | **$25M+ Est. Valuation** (Series A funded) | DETECT-3B-Omni model with 98.3% accuracy. Teams-native pinned app for live call audio/video verification and voice match defense. |
 | **[Reality Guard](https://www.realityguard.ai/)** 🎬 | $49 / month (Basic Creator plan) | 10 free video scans upon signup | **$5M+ Est. Valuation** (Bootstrapped/Early Stage) | Specialized video facial motion & lip-sync deepfake detection optimized for synthetic video streams. |
+| **[secuveri](https://secuveri.com/)** 🪪 | CHF 0.89 / ID check (pay per verification); Business plan CHF 99 / month | 50 verifications free every month, free sandbox, CHF 50 live credit on approval | **Early Stage** (Swiss GmbH, founded 2026) | Identity verification with deepfake and morph detection built into every ID check, plus selfie liveness and face match for KYC onboarding. EU-hosted. |
 
 ---
 
